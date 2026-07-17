@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Mondial</title>
+    <link rel="stylesheet" href="css/mode.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 Atlas Mondial </h1>
+        <p>Vivre le monde en un clic.</p>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+
+            <form id="countryForm">
+
+                <label for="countryInput">
+                    country name
+                </label>
+
+                <input
+                    type="text"
+                    id="countryInput"
+                    placeholder="Exemple : Haiti"
+                    aria-describedby="errorMessage">
+
+                <button type="submit">
+                    search
+                </button>
+
+            </form>
+
+
+            <p id="errorMessage" class="error"></p>
+
+        </section>
+
+
+        <!-- loading button -->
+
+        <section id="loading" class="loading hidden">
+
+            <div class="spinner"></div>
+
+            <p>Chargement...</p>
+
+        </section>
+
+
+        <!-- presentation Box -->
+
+        <section id="countryCard" class="card hidden">
+            
+            <div>
+                <img
+                id="flag"
+                src=""
+                alt="">
+
+                <h2 id="countryName"></h2>
+            </div>
+            <div>
+                <p>
+                    <strong>🏛 Capitale :</strong>
+                    <span id="capital"></span>
+                </p>
+
+                <p>
+                    <strong>👥 Population :</strong>
+                    <span id="population"></span>
+                </p>
+
+                <p>
+                    <strong>🌎 Région :</strong>
+                    <span id="region"></span>
+                </p>
+
+                <p>
+                    <strong>💰 Monnaie :</strong>
+                    <span id="currency"></span>
+                </p>
+
+                <p>
+                    <strong>🗣 Langues :</strong>
+                    <span id="languages"></span>
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- footer -->
+
+    <footer>
+
+        <p>
+            LOG3500 - Devoir2 | Atlas Mondial 
+        </p>
+
+    </footer>
+
+
+    <!--  JavaScript -->
+
+    <script src="javascript/app.js"></script>
+
+</body>
+
+</html>
